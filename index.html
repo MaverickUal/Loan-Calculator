@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loan calculator</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Loan calculator</h1>
+  <p class="lead">For a fixed-rate loan with equal monthly payments. Figures are estimates.</p>
+  <label for="amt">Loan amount</label><input id="amt" inputmode="decimal" value="200000">
+  <label for="rate">Yearly interest rate (%)</label><input id="rate" inputmode="decimal" value="6">
+  <label for="yrs">Term (years)</label><input id="yrs" type="number" min="1" max="50" value="30">
+  <section aria-live="polite">
+    <p class="hint">Monthly payment</p><p class="big" id="pay"></p>
+    <p id="sum" class="status"></p>
+  </section>
+  <details><summary>First 12 payments</summary>
+    <div style="overflow-x:auto"><table><thead><tr><th scope="col">Month</th><th scope="col">Interest</th><th scope="col">Principal</th><th scope="col">Balance</th></tr></thead><tbody id="rows"></tbody></table></div>
+  </details>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
